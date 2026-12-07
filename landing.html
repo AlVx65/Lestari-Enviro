@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lestari Enviro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--glass:#e9f3ef;--pine:#0f3d33;--pine2:#165a49;--leaf:#2f8f5b;--sun:#f5a524;--soil:#5a3d2b;--ink:#13261f;--mute:#4d6a60;--white:#fff;
+--h:"Bricolage Grotesque","Trebuchet MS",sans-serif;--b:"Figtree","Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:var(--b);color:var(--ink);background:var(--white);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:var(--h);line-height:1.1;color:var(--pine)}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;padding:14px 24px;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid transparent}
+.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.b1{background:var(--sun);color:#2a1a00}.b1:hover{background:#ffb93c}
+.b2{border-color:var(--pine);color:var(--pine)}.b2:hover{background:var(--pine);color:#fff}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-family:var(--h);font-weight:800;font-size:22px;color:var(--pine);text-decoration:none}
+.logo span{color:var(--leaf)}
+.hero{background:linear-gradient(180deg,var(--glass),#f6fbf9 90%);padding-bottom:56px}
+.hg{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;padding-top:24px}
+.hero h1{font-size:clamp(36px,5.4vw,60px);font-weight:800;letter-spacing:-.02em}
+.hero p.lead{font-size:19px;color:var(--mute);margin:20px 0 28px;max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;padding-top:24px;border-top:2px solid #cfe3da}
+.facts b{display:block;font-family:var(--h);font-size:19px;color:var(--pine)}.facts span{font-size:15px;color:var(--mute)}
+.art{width:100%;height:auto}
+.pulse{animation:p 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes p{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+section{padding:80px 0}
+.sh{max-width:640px;margin-bottom:40px}.sh h2{font-size:clamp(28px,4vw,42px);font-weight:800}.sh p{color:var(--mute);margin-top:12px}
+.problem{background:var(--pine);color:#d9efe5}.problem h2{color:#fff}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.pg p{margin-top:14px;font-size:18px}.pg strong{color:var(--sun)}
+.pk{display:grid;grid-template-columns:1.25fr 1fr;gap:20px}
+.main{background:var(--pine);color:#d9efe5;border-radius:24px;padding:36px;grid-row:span 2}
+.main h3{color:#fff;font-size:30px}.main .pr{font-family:var(--h);font-size:40px;font-weight:800;color:var(--sun);margin:14px 0 4px}
+.main ul{list-style:none;padding:0;margin:18px 0 26px}.main li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid #2a5c4d}
+.main li:before{content:"";position:absolute;left:4px;top:17px;width:12px;height:7px;border-left:3px solid var(--sun);border-bottom:3px solid var(--sun);transform:rotate(-45deg)}
+.sm{background:var(--glass);border-radius:16px;padding:26px}.sm h3{font-size:22px}.sm .pr{font-weight:600;color:var(--leaf);margin:6px 0 10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+.st{border-top:4px solid var(--leaf);padding-top:18px}.st:before{counter-increment:s;content:counter(s);font-family:var(--h);font-weight:800;font-size:44px;color:var(--sun);display:block;line-height:1}
+.st h3{font-size:22px;margin:10px 0 6px}.st p{color:var(--mute)}
+.why{background:var(--glass)}
+.wl{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.wl div{padding:18px 0 18px 18px;border-left:4px solid var(--leaf);margin:10px 0}
+.wl b{font-family:var(--h);font-size:20px;color:var(--pine);display:block}.wl span{color:var(--mute)}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.who div{border:2px solid #cfe3da;border-radius:18px;padding:28px}.who h3{font-size:24px;margin-bottom:8px}
+.who p{color:var(--mute)}
+details{border-bottom:1px solid #cfe3da;padding:18px 0;max-width:760px}
+summary{cursor:pointer;font-weight:600;font-size:18px;color:var(--pine);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:24px;color:var(--leaf);line-height:1}
+details[open] summary:after{content:"\2212"}details p{margin-top:10px;color:var(--mute)}
+.end{background:linear-gradient(135deg,var(--pine),var(--pine2));color:#d9efe5;text-align:center;padding:84px 0}
+.end h2{color:#fff;font-size:clamp(28px,4.4vw,46px);max-width:700px;margin:0 auto 16px}.end p{max-width:560px;margin:0 auto 28px}
+footer{padding:28px 0;color:var(--mute);font-size:15px;text-align:center}
+@media(max-width:860px){.hg,.pg,.pk,.wl,.who{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.main{grid-row:auto}.facts{grid-template-columns:1fr}section{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="hero"><div class="wrap">
+<header><a class="logo" href="#">Lestari<span> Enviro</span></a><a class="btn b2" href="https://wa.me/{{WA}}?text=Halo%20Lestari%20Enviro%2C%20saya%20ingin%20tanya%20produknya." target="_blank" rel="noopener">Chat WhatsApp</a></header>
+<div class="hg"><div>
+<h1>Pantau greenhouse dan kandang dari HP, tanpa menebak-nebak.</h1>
+<p class="lead">Lestari Enviro menyatukan sensor bertenaga surya, aplikasi pengelola kebun, dan pasar hasil tani. Dibuat di Pontianak, dikirim ke seluruh Indonesia.</p>
+<div class="cta"><a class="btn b1" href="https://wa.me/{{WA}}?text=Halo%20Lestari%20Enviro%2C%20saya%20ingin%20konsultasi%20alat%20IoE." target="_blank" rel="noopener">Konsultasi lewat WhatsApp</a><a class="btn b2" href="#produk">Lihat produk</a></div>
+</div>
+<svg class="art" viewBox="0 0 520 440" role="img" aria-label="Ilustrasi greenhouse dengan sensor, panel surya, dan data di HP">
+<circle cx="440" cy="60" r="34" fill="#f5a524"/><circle cx="440" cy="60" r="50" fill="#f5a524" opacity=".18"/>
+<path d="M30 380V200Q30 90 190 90T350 200V380Z" fill="#fff" stroke="#165a49" stroke-width="5"/>
+<path d="M30 200Q190 150 350 200M110 130V380M190 90V380M270 130V380" stroke="#165a49" stroke-width="3" fill="none" opacity=".35"/>
+<rect x="10" y="380" width="360" height="26" rx="8" fill="#5a3d2b"/>
+<g fill="#2f8f5b"><path d="M70 380q-6-40 0-60q10 30 0 60"/><path d="M110 380q-6-50 0-80q10 40 0 80"/><path d="M150 380q-6-36 0-56q10 28 0 56"/><path d="M230 380q-6-46 0-72q10 36 0 72"/><path d="M270 380q-6-34 0-52q10 26 0 52"/><path d="M310 380q-6-48 0-76q10 38 0 76"/></g>
+<g fill="#f5a524"><circle cx="190" cy="200" r="7"/><circle cx="90" cy="290" r="6"/><circle cx="290" cy="280" r="6"/></g>
+<g fill="none" stroke="#f5a524" stroke-width="3"><circle class="pulse" cx="190" cy="200" r="7"/><circle class="pulse" cx="90" cy="290" r="6" style="animation-delay:.8s"/><circle class="pulse" cx="290" cy="280" r="6" style="animation-delay:1.6s"/></g>
+<path d="M190 200L190 150M90 290L110 150M290 280L270 150" stroke="#f5a524" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="165" y="132" width="50" height="20" rx="5" fill="#0f3d33"/><circle cx="190" cy="142" r="4" fill="#7fe3b0"/>
+<path d="M395 330l60-40 40 26-60 40z" fill="#0f3d33"/><path d="M405 332l50-32M425 346l50-32" stroke="#7fe3b0" stroke-width="1.5"/><path d="M431 358v32" stroke="#5a3d2b" stroke-width="6"/>
+<g fill="none" stroke="#165a49" stroke-width="3" stroke-linecap="round"><path d="M222 142q32-30 70-26" opacity=".9"/><path d="M222 142q40-50 100-44" opacity=".5"/></g>
+<rect x="340" y="60" width="104" height="184" rx="16" fill="#0f3d33" stroke="#fff" stroke-width="3" transform="translate(10 40)"/>
+<g font-family="Figtree,Arial,sans-serif" transform="translate(10 40)"><text x="356" y="92" font-size="9" fill="#9fd9bf">Greenhouse A</text>
+<text x="356" y="124" font-size="24" font-weight="700" fill="#fff">28,4°C</text><text x="356" y="140" font-size="9" fill="#9fd9bf">Suhu</text>
+<text x="356" y="176" font-size="24" font-weight="700" fill="#fff">78%</text><text x="356" y="192" font-size="9" fill="#9fd9bf">Kelembapan</text>
+<rect x="356" y="206" width="72" height="22" rx="6" fill="#f5a524"/><text x="392" y="221" font-size="9" fill="#2a1a00" text-anchor="middle" font-weight="700">Contoh tampilan</text></g>
+</svg></div>
+<div class="facts"><div><b>Sejak Januari 2021</b><span>Berjualan dan terus mengembangkan produk</span></div><div><b>Dari Pontianak</b><span>Menjangkau seluruh Indonesia, bahkan luar negeri</span></div><div><b>Tahan cuaca lembap</b><span>Dirancang untuk kondisi greenhouse dan kandang</span></div></div>
+</div></div>
+
+<section class="problem"><div class="wrap pg"><div><h2>Suhu dan kelembapan berubah cepat. Mata kita tidak bisa mengikutinya.</h2></div>
+<div><p>Hujan deras, malam yang dingin, atau kandang yang pengap bisa mengubah kondisi dalam hitungan jam. Kalau baru dicek manual, <strong>kita sering tahu setelah tanaman atau ternak sudah terganggu.</strong></p><p>Sensor Lestari Enviro mengirim datanya ke HP Anda, jadi keputusan diambil dari data, bukan dari kira-kira.</p></div></div></section>
+
+<section id="produk"><div class="wrap"><div class="sh"><h2>Tiga produk, satu tujuan: kebun dan kandang yang lebih terkendali</h2><p>Mulai dari alatnya dulu, tambah sistem pengelola kebun kapan saja.</p></div>
+<div class="pk"><div class="main"><h3>Alat IoE</h3><div class="pr">Rp7.500.000</div><span>per set, siap dipasang</span>
+<ul><li>Sensor untuk memantau greenhouse atau kandang</li><li>Gateway yang mengirim data ke HP</li><li>Panel surya sebagai sumber daya</li><li>Satu set dikemas seberat 6 kg</li></ul>
+<a class="btn b1" href="https://wa.me/{{WA}}?text=Halo%2C%20saya%20ingin%20pesan%20Alat%20IoE." target="_blank" rel="noopener">Tanya Alat IoE</a></div>
+<div class="sm"><h3>Aplikasi pengelola kebun (ERP)</h3><div class="pr">Rp299.000 per kebun per bulan</div><p>Ramalan penjualan, panen, serta tanam dan tumbuh dalam satu sistem.</p></div>
+<div class="sm"><h3>Pasar hasil tani dan ternak</h3><div class="pr">Gratis</div><p>Platform jual beli yang mempertemukan penjual dan pembeli hasil pertanian dan peternakan.</p></div></div></div></section>
+
+<section class="why"><div class="wrap"><div class="sh"><h2>Cara kerjanya</h2></div>
+<div class="steps"><div class="st"><h3>Pasang</h3><p>Pasang sensor di dalam greenhouse atau kandang, letakkan panel surya di tempat yang terkena matahari, lalu hubungkan gateway.</p></div>
+<div class="st"><h3>Pantau</h3><p>Data suhu dan kelembapan muncul real-time di HP Anda, di mana pun Anda berada.</p></div>
+<div class="st"><h3>Putuskan</h3><p>Ambil tindakan lebih awal, dan rencanakan tanam, panen, serta penjualan dengan sistem ERP.</p></div></div></div></section>
+
+<section><div class="wrap"><div class="sh"><h2>Yang paling sering dipuji pembeli</h2><p>Ini kata mereka tentang Lestari Enviro.</p></div>
+<div class="wl"><div><b>Akurat</b><span>Data yang terbaca bisa dijadikan dasar keputusan.</span></div><div><b>Tahan cuaca lembap</b><span>Tetap bekerja di lingkungan greenhouse dan kandang.</span></div><div><b>Mudah dipasang</b><span>Tidak perlu keahlian teknis khusus untuk memulai.</span></div><div><b>Real-time di HP</b><span>Lihat kondisi kebun dan kandang kapan saja.</span></div><div><b>Tim cepat membantu</b><span>Ada kendala? Tim kami siap bantu.</span></div><div><b>Langganan terjangkau</b><span>Dengan pelatihan gratis untuk memulai.</span></div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="sh"><h2>Cocok untuk siapa?</h2></div>
+<div class="who"><div><h3>Petani hortikultura greenhouse</h3><p>Pantau suhu dan kelembapan, lalu rencanakan tanam dan panen dengan lebih tenang.</p></div><div><h3>Peternak</h3><p>Pantau kondisi kandang tanpa harus bolak-balik, dan jual hasil ternak lewat platform kami.</p></div></div></div></section>
+
+<section class="why"><div class="wrap"><div class="sh"><h2>Pertanyaan yang sering muncul</h2></div>
+<details><summary>Apa saja isi satu set Alat IoE?</summary><p>Satu set berisi sensor, gateway, dan panel surya. Harganya Rp7.500.000 dengan berat kemas 6 kg.</p></details>
+<details><summary>Apakah perlu sambungan listrik?</summary><p>Alat dilengkapi panel surya, jadi Anda tidak perlu menyiapkan sumber daya terpisah untuk perangkatnya.</p></details>
+<details><summary>Bisa dikirim ke luar Kalimantan?</summary><p>Bisa. Kami menjangkau seluruh Indonesia. Kirim kota tujuan lewat WhatsApp dan kami hitungkan ongkirnya.</p></details>
+<details><summary>Saya belum paham IoT. Apakah bisa dibantu?</summary><p>Tentu. Tim kami menjelaskan dari awal dan menyediakan pelatihan gratis.</p></details>
+<details><summary>Apa bedanya Alat IoE dan ERP?</summary><p>Alat IoE memantau kondisi di lapangan. ERP membantu merencanakan penjualan, panen, dan tanam. Keduanya bisa dipakai bersama atau sendiri-sendiri.</p></details></div></section>
+
+<div class="end"><div class="wrap"><h2>Mulai dari satu pertanyaan lewat WhatsApp</h2><p>Ceritakan jenis greenhouse atau kandang Anda. Tim kami bantu pilihkan yang paling pas.</p>
+<a class="btn b1" href="https://wa.me/{{WA}}?text=Halo%20Lestari%20Enviro%2C%20saya%20ingin%20konsultasi." target="_blank" rel="noopener">Chat WhatsApp sekarang</a></div></div>
+<footer>Lestari Enviro, Pontianak, Kalimantan Barat. Berjualan sejak Januari 2021.</footer>
+<script>
+function fit(){try{window.frameElement.style.height=document.documentElement.scrollHeight+"px"}catch(e){}}
+window.addEventListener("load",fit);window.addEventListener("resize",fit);
+if(window.ResizeObserver){new ResizeObserver(fit).observe(document.body)}
+</script></body></html>
